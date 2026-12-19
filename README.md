@@ -15,7 +15,8 @@
 <div align="center">
   <h3>🔥 My TryHackMe Stats</h3>
   <a href="https://tryhackme.com/p/Tharon">
-    <img width="700" height="362" alt="image" src="<img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/98c73ebb-1787-493d-a762-43e5cad79240" />
+    <img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/b34e19ef-06b3-423a-ba02-717295cc28d7" />
+ />
 " alt="TryHackMe Badge" />
   </a>
 </div>
