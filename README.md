@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  🎓 3rd-year Cybersecurity Student | 🛡️ Web App Pentesting and Security Analyst| 🚩 CTF Competitor
+  🎓 3rd-year Cybersecurity Student | 🛡️ Pentesting and Security Analyst | 🚩 CTF Competitor
 </p>
 
 ---
@@ -18,14 +18,5 @@
     <img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/b34e19ef-06b3-423a-ba02-717295cc28d7" />
   </a>
 </div>
-
----
-
-### 🔭 My Projects
-
-* 🔐 **[Cryptosystem 3WISE](https://github.com/pawelorenc/Kryptosystem-3WISE)** – Cryptanalysis and implementation of the MinRank attack to break the system.
-* 🛡️ **[miniSIEM](https://github.com/Tharon23/miniSIEM-Flask)** – A lightweight Security Information and Event Management system built with Flask.
-* 🔍 **[AfricanFalls Walkthrough](https://github.com/Tharon23/AfricanFalls-walkthrough)** – Digital Forensics artifact analysis for a Cyber Defenders challenge.
-* 🗄️ **[Database Project](https://github.com/Tharon23/Bazy-Danych-Projekt)** – Academic database design and implementation.
 
 ---
